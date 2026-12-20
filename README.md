@@ -1,6 +1,6 @@
 # racing-logger
-Snapshots AU thoroughbred win prices for every bookie on PuntersEdge (free tier) every 20 min
-and stores them in `data/YYYY-MM.csv`. Credit use: 2 per run, about 2,600 a month; runs skip
+Snapshots AU thoroughbred win prices for every bookie on PuntersEdge (free tier) every 30 min
+and stores them in `data/YYYY-MM.csv`. Credit use: 2 per run, about 1,490 a month (free tier = 1,500); runs skip
 themselves when fewer than 60 credits are left.
 
 Analysis (once Betfair's monthly `Aus_Thoroughbreds_YYYY_MM_Win.csv` is out):

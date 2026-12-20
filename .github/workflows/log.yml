@@ -1,7 +1,7 @@
 name: log-prices
 on:
   schedule:
-    - cron: "*/20 0-13 * * *"   # every 20 min, ~11am-midnight Sydney (UTC+11)
+    - cron: "5,35 0-11 * * *"   # every 30 min, ~11am-11pm Sydney (UTC+11); 24 runs/day fits the 1,500-credit free tier
   workflow_dispatch:
 permissions:
   contents: write

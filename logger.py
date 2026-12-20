@@ -1,6 +1,6 @@
 """Racing price logger: snapshots AU thoroughbred bookie win prices from PuntersEdge (free tier).
 
-Each run (every 20 min via GitHub Actions) calls next-to-go once (2 credits) and appends one row
+Each run (every 30 min via GitHub Actions) calls next-to-go once (2 credits) and appends one row
 per race/runner/bookmaker for races jumping within the next 60 min to data/YYYY-MM.csv.
 Later, analyse.py joins these with Betfair BSP from the monthly Aus_Thoroughbreds_YYYY_MM_Win.csv.
 """

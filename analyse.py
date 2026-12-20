@@ -10,7 +10,7 @@ import argparse, re, numpy as np, pandas as pd
 def norm(s): return re.sub(r"[^a-z]", "", str(s).lower())
 
 ap = argparse.ArgumentParser(); ap.add_argument("logs", nargs="+"); ap.add_argument("--bf", nargs="+", required=True)
-ap.add_argument("--max-mins", type=float, default=15)
+ap.add_argument("--max-mins", type=float, default=30)
 a = ap.parse_args()
 
 L = pd.concat([pd.read_csv(f) for f in a.logs])
