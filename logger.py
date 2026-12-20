@@ -76,6 +76,12 @@ def main():
         if new: w.writerow(COLS)
         w.writerows(rows)
     print(f"{now:%H:%M}Z races={len(races)} rows={len(rows)} credits_left={left}")
+    import json
+    def scrub(x):
+        if isinstance(x, dict): return {k: ("***" if "key" in k.lower() and isinstance(v, str) else scrub(v)) for k, v in x.items()}
+        if isinstance(x, list): return [scrub(i) for i in x[:10]]
+        return x
+    pathlib.Path("data/usage_latest.json").write_text(json.dumps(scrub(usage), indent=1, default=str))
     with open("data/usage.log", "a") as fh:
         fh.write(f"{now.isoformat(timespec='minutes')} rows={len(rows)} credits_left={left}\n")
 
