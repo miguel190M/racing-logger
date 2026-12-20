@@ -1,0 +1,165 @@
+{
+ "plan": "free",
+ "trial": {
+  "plan": "plus",
+  "active": false,
+  "started_at": "2026-12-06T01:49:13Z",
+  "ends_at": "2026-12-13T01:49:13Z",
+  "days_left": 0.0,
+  "covers": [
+   "the full closing-line archive",
+   "price paths",
+   "every win/place/top-N market",
+   "closing-line value scoring",
+   "the intelligence scan",
+   "the market-summary archive",
+   "races up to 7 days ahead",
+   "past-race price history",
+   "sports odds history",
+   "bet-slip links"
+  ],
+  "not_included": [
+   "webhooks",
+   "stored link templates",
+   "the form backfill"
+  ],
+  "credits": "the Free allowance applies throughout; the trial adds endpoints, not credits"
+ },
+ "account_email_masked": "mig***@gmail.com",
+ "password_set": true,
+ "billing_attached": false,
+ "past_due": null,
+ "credits_used": 6,
+ "credits_limit": 1500,
+ "credits_remaining": 1494,
+ "reset_at": "2026-12-06T01:49:13.789628",
+ "period_start": "2026-12-06T01:49:13.789628",
+ "next_reset_at": "2027-01-01T00:00:00",
+ "burn_rate_per_day": 0.43,
+ "projected_month_end_credits": 11,
+ "projected_exhaustion_date": null,
+ "warning": null,
+ "upgrade": null,
+ "all_time": {
+  "calls": 3,
+  "credits": 6,
+  "endpoints": 1
+ },
+ "all_time_by_endpoint": [
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "calls": 3,
+   "credits": 6
+  }
+ ],
+ "usage_by_endpoint": [
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "calls": 3,
+   "credits": 6
+  }
+ ],
+ "recent_activity": [
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
+   "ts": "2026-12-20T03:52:47.311163"
+  },
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
+   "ts": "2026-12-07T11:21:15.976390"
+  },
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
+   "ts": "2026-12-07T11:20:25.507216"
+  }
+ ],
+ "usage_by_endpoint_period": [
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "calls": 3,
+   "credits": 6
+  }
+ ],
+ "recent_activity_period": [
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
+   "ts": "2026-12-20T03:52:47.311163"
+  },
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
+   "ts": "2026-12-07T11:21:15.976390"
+  },
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
+   "ts": "2026-12-07T11:20:25.507216"
+  }
+ ],
+ "pool": null,
+ "overage": {
+  "enabled": false,
+  "eligible": false,
+  "rate_per_1000_cents": 0,
+  "currency": "aud",
+  "max_credits": 0,
+  "ceiling": 1500,
+  "credits_over_this_period": 0,
+  "estimated_cents_this_period": 0
+ },
+ "credits_remaining_with_overage": 1494,
+ "plans": {
+  "free": {
+   "credits_per_month": 1500,
+   "price_aud": 0,
+   "self_serve": true,
+   "available": true
+  },
+  "unlimited": {
+   "credits_per_month": 5000000,
+   "price_aud": 249,
+   "self_serve": true,
+   "available": true
+  },
+  "pro_plus": {
+   "credits_per_month": 300000,
+   "price_aud": 99,
+   "self_serve": true,
+   "available": true
+  },
+  "enterprise": {
+   "credits_per_month": 10000000,
+   "price_aud": 990,
+   "self_serve": false,
+   "available": true
+  },
+  "racing": {
+   "credits_per_month": 75000,
+   "price_aud": 29,
+   "self_serve": true,
+   "available": true
+  },
+  "hobby": {
+   "credits_per_month": 7500,
+   "price_aud": 9,
+   "self_serve": true,
+   "available": true
+  },
+  "plus": {
+   "credits_per_month": 140000,
+   "price_aud": 49,
+   "self_serve": true,
+   "available": true
+  },
+  "platform": {
+   "credits_per_month": 1500000,
+   "price_aud": 199,
+   "self_serve": true,
+   "available": true
+  }
+ }
+}
