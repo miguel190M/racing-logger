@@ -29,37 +29,42 @@
  "password_set": true,
  "billing_attached": false,
  "past_due": null,
- "credits_used": 16,
+ "credits_used": 18,
  "credits_limit": 1500,
- "credits_remaining": 1484,
+ "credits_remaining": 1482,
  "reset_at": "2026-12-06T01:49:13.789628",
  "period_start": "2026-12-06T01:49:13.789628",
  "next_reset_at": "2027-01-01T00:00:00",
- "burn_rate_per_day": 0.99,
- "projected_month_end_credits": 25,
+ "burn_rate_per_day": 1.09,
+ "projected_month_end_credits": 28,
  "projected_exhaustion_date": null,
  "warning": null,
  "upgrade": null,
  "all_time": {
-  "calls": 8,
-  "credits": 16,
+  "calls": 9,
+  "credits": 18,
   "endpoints": 1
  },
  "all_time_by_endpoint": [
   {
    "endpoint": "/v1/racing/next-to-go",
-   "calls": 8,
-   "credits": 16
+   "calls": 9,
+   "credits": 18
   }
  ],
  "usage_by_endpoint": [
   {
    "endpoint": "/v1/racing/next-to-go",
-   "calls": 8,
-   "credits": 16
+   "calls": 9,
+   "credits": 18
   }
  ],
  "recent_activity": [
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
+   "ts": "2026-12-22T06:32:09.956305"
+  },
   {
    "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
@@ -104,11 +109,16 @@
  "usage_by_endpoint_period": [
   {
    "endpoint": "/v1/racing/next-to-go",
-   "calls": 8,
-   "credits": 16
+   "calls": 9,
+   "credits": 18
   }
  ],
  "recent_activity_period": [
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
+   "ts": "2026-12-22T06:32:09.956305"
+  },
   {
    "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
@@ -161,7 +171,7 @@
   "credits_over_this_period": 0,
   "estimated_cents_this_period": 0
  },
- "credits_remaining_with_overage": 1484,
+ "credits_remaining_with_overage": 1482,
  "plans": {
   "free": {
    "credits_per_month": 1500,
