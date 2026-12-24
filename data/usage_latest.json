@@ -29,40 +29,45 @@
  "password_set": true,
  "billing_attached": false,
  "past_due": null,
- "credits_used": 22,
+ "credits_used": 24,
  "credits_limit": 1500,
- "credits_remaining": 1478,
+ "credits_remaining": 1476,
  "reset_at": "2026-12-06T01:49:13.789628",
  "period_start": "2026-12-06T01:49:13.789628",
  "next_reset_at": "2027-01-01T00:00:00",
- "burn_rate_per_day": 1.26,
- "projected_month_end_credits": 32,
+ "burn_rate_per_day": 1.32,
+ "projected_month_end_credits": 34,
  "projected_exhaustion_date": null,
  "warning": null,
  "upgrade": null,
  "all_time": {
-  "calls": 11,
-  "credits": 22,
+  "calls": 12,
+  "credits": 24,
   "endpoints": 1
  },
  "all_time_by_endpoint": [
   {
    "endpoint": "/v1/racing/next-to-go",
-   "calls": 11,
-   "credits": 22
+   "calls": 12,
+   "credits": 24
   }
  ],
  "usage_by_endpoint": [
   {
    "endpoint": "/v1/racing/next-to-go",
-   "calls": 11,
-   "credits": 22
+   "calls": 12,
+   "credits": 24
   }
  ],
  "recent_activity": [
   {
    "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
+   "ts": "2026-12-23T13:34:03.161156"
+  },
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
    "ts": "2026-12-23T05:48:10.987731"
   },
   {
@@ -104,24 +109,24 @@
    "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
    "ts": "2026-12-20T03:52:47.311163"
-  },
-  {
-   "endpoint": "/v1/racing/next-to-go",
-   "credits": 2,
-   "ts": "2026-12-07T11:21:15.976390"
   }
  ],
  "usage_by_endpoint_period": [
   {
    "endpoint": "/v1/racing/next-to-go",
-   "calls": 11,
-   "credits": 22
+   "calls": 12,
+   "credits": 24
   }
  ],
  "recent_activity_period": [
   {
    "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
+   "ts": "2026-12-23T13:34:03.161156"
+  },
+  {
+   "endpoint": "/v1/racing/next-to-go",
+   "credits": 2,
    "ts": "2026-12-23T05:48:10.987731"
   },
   {
@@ -163,11 +168,6 @@
    "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
    "ts": "2026-12-20T03:52:47.311163"
-  },
-  {
-   "endpoint": "/v1/racing/next-to-go",
-   "credits": 2,
-   "ts": "2026-12-07T11:21:15.976390"
   }
  ],
  "pool": null,
@@ -181,7 +181,7 @@
   "credits_over_this_period": 0,
   "estimated_cents_this_period": 0
  },
- "credits_remaining_with_overage": 1478,
+ "credits_remaining_with_overage": 1476,
  "plans": {
   "free": {
    "credits_per_month": 1500,
