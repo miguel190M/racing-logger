@@ -35,33 +35,38 @@
  "reset_at": "2026-12-06T01:49:13.789628",
  "period_start": "2026-12-06T01:49:13.789628",
  "next_reset_at": "2027-01-01T00:00:00",
- "burn_rate_per_day": 1.41,
- "projected_month_end_credits": 36,
+ "burn_rate_per_day": 1.36,
+ "projected_month_end_credits": 35,
  "projected_exhaustion_date": null,
  "warning": null,
  "upgrade": null,
  "all_time": {
-  "calls": 13,
+  "calls": 14,
   "credits": 26,
   "endpoints": 1
  },
  "all_time_by_endpoint": [
   {
    "endpoint": "/v1/racing/next-to-go",
-   "calls": 13,
+   "calls": 14,
    "credits": 26
   }
  ],
  "usage_by_endpoint": [
   {
    "endpoint": "/v1/racing/next-to-go",
-   "calls": 13,
+   "calls": 14,
    "credits": 26
   }
  ],
  "recent_activity": [
   {
    "endpoint": "/v1/racing/next-to-go",
+   "credits": 0,
+   "ts": "2026-12-24T13:40:11.522186"
+  },
+  {
+   "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
    "ts": "2026-12-24T05:52:08.065800"
   },
@@ -104,23 +109,23 @@
    "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
    "ts": "2026-12-20T10:00:47.957954"
-  },
-  {
-   "endpoint": "/v1/racing/next-to-go",
-   "credits": 2,
-   "ts": "2026-12-20T03:54:30.322145"
   }
  ],
  "usage_by_endpoint_period": [
   {
    "endpoint": "/v1/racing/next-to-go",
-   "calls": 13,
+   "calls": 14,
    "credits": 26
   }
  ],
  "recent_activity_period": [
   {
    "endpoint": "/v1/racing/next-to-go",
+   "credits": 0,
+   "ts": "2026-12-24T13:40:11.522186"
+  },
+  {
+   "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
    "ts": "2026-12-24T05:52:08.065800"
   },
@@ -163,11 +168,6 @@
    "endpoint": "/v1/racing/next-to-go",
    "credits": 2,
    "ts": "2026-12-20T10:00:47.957954"
-  },
-  {
-   "endpoint": "/v1/racing/next-to-go",
-   "credits": 2,
-   "ts": "2026-12-20T03:54:30.322145"
   }
  ],
  "pool": null,
